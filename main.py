@@ -259,6 +259,9 @@ def draw():
     c.poly([(812, 772), (852, 828), (812, 884), (772, 828)], RED)
     c.text("OPERATOR", 512, 794, 10, INK)
     c.text("03:00", 512, 888, 4, GOLD)
+    # small sparkle accents flanking the timestamp for balance
+    c.star(404, 902, 11, CREAM)
+    c.star(620, 902, 11, CREAM)
     return c
 
 
